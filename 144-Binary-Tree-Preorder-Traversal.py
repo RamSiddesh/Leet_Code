@@ -6,16 +6,16 @@
 #         self.right = right
 class Solution:
     def preorderTraversal(self, root: TreeNode | None) -> list[int]:
-        res = []
+        preorder_res = []
 
         def preorder(root):
             if not root:
                 return
-            res.append(root.val)
+            preorder_res.append(root.val)
             preorder(root.left)
             preorder(root.right)
 
         preorder(root)
 
-        return res
+        return preorder_res
         
