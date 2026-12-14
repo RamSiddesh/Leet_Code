@@ -7,7 +7,7 @@
 class Solution:
     def postorderTraversal(self, root: TreeNode | None) -> list[int]:
 
-        res = []
+        postorder_res = []
 
         def postorder(root):
 
@@ -16,9 +16,9 @@ class Solution:
 
             postorder(root.left)
             postorder(root.right)
-            res.append(root.val)
+            postorder_res.append(root.val)
 
         postorder(root)
 
-        return res
+        return postorder_res
         
